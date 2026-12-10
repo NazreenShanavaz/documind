@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+pypdf
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-ollama
+sentence-transformers
